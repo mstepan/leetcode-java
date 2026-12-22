@@ -1,0 +1,14 @@
+[
+  {
+    "label": "Run Main",
+    "command": "./mvnw -q compiler:compile && java -cp target/classes com.github.mstepan.leetcode.Main",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Run Current Java File",
+    "command": "java \"$ZED_FILE\"",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "reveal": "no_focus",
+    "show_command": false
+  }
+]

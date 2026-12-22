@@ -102,8 +102,9 @@ public class DifferentWaysToAddParentheses {
                 case '+' -> leftVal + rightVal;
                 case '-' -> leftVal - rightVal;
                 case '*' -> leftVal * rightVal;
-                default -> throw new IllegalStateException(
-                        "Undefined operation: %c".formatted(opSymbol));
+                default ->
+                        throw new IllegalStateException(
+                                "Undefined operation: %c".formatted(opSymbol));
             };
         }
     }

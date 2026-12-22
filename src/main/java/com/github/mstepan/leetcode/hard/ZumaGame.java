@@ -31,8 +31,9 @@ public class ZumaGame {
                         case 'B' -> 'C';
                         case 'G' -> 'D';
                         case 'W' -> 'E';
-                        default -> throw new IllegalStateException(
-                                "Unexpected value: " + str.charAt(i));
+                        default ->
+                                throw new IllegalStateException(
+                                        "Unexpected value: " + str.charAt(i));
                     };
 
             buf.append(other);

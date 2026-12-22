@@ -1,0 +1,21 @@
+{
+  "languages": {
+    "Java": {
+      "format_on_save": "on",
+      "formatter": {
+        "external": {
+          "command": "/bin/bash",
+          "arguments": [
+            "-o", "pipefail", "-c",
+            "format() { \"$HOME/.sdkman/candidates/java/21.0.2-graalce/bin/java\" -jar \"$HOME/.m2/repository/com/google/googlejavaformat/google-java-format/1.27.0/google-java-format-1.27.0-all-deps.jar\" --aosp \"$@\" -; }; format --fix-imports-only | format"
+          ]
+        }
+      }
+    }
+  },
+  "terminal": {
+    "env": {
+      "JAVA_HOME": "/Users/maksym/.sdkman/candidates/java/21.0.2-graalce"
+    }
+  }
+}

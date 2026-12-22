@@ -1,0 +1,15 @@
+[
+  {
+    "label": "Debug Main",
+    "adapter": "Java",
+    "request": "launch",
+    "mainClass": "com.github.mstepan.leetcode.Main",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "build": {
+      "label": "Compile Java",
+      "command": "./mvnw",
+      "args": ["-q", "compiler:compile"],
+      "cwd": "$ZED_WORKTREE_ROOT"
+    }
+  }
+]

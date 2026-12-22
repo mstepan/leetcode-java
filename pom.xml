@@ -20,7 +20,7 @@
 
         <!-- Spotless code formatting -->
         <spotless.plugin.version>2.37.0</spotless.plugin.version>
-        <google.java.format.version>1.17.0</google.java.format.version>
+        <google.java.format.version>1.27.0</google.java.format.version>
 
         <!-- Jacoco code coverage -->
         <jacoco.line.coverage.minimum>80</jacoco.line.coverage.minimum>
@@ -154,7 +154,7 @@
                     <plugin>
                         <groupId>org.jacoco</groupId>
                         <artifactId>jacoco-maven-plugin</artifactId>
-                        <version>0.8.12</version>
+                        <version>0.8.14</version>
                         <executions>
                             <execution>
                                 <id>jacoco-prepare-agent</id>

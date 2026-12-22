@@ -70,8 +70,9 @@ public class IntegerToEnglishWords {
                 case HUNDRED -> THOUSAND;
                 case THOUSAND -> MILLION;
                 case MILLION -> BILLION;
-                default -> throw new IllegalStateException(
-                        "Can't find next suffix for %s".formatted(this));
+                default ->
+                        throw new IllegalStateException(
+                                "Can't find next suffix for %s".formatted(this));
             };
         }
     }
@@ -121,8 +122,9 @@ public class IntegerToEnglishWords {
             case '7' -> "Seven";
             case '8' -> "Eight";
             case '9' -> "Nine";
-            default -> throw new IllegalStateException(
-                    "Can't convert SINGLE character '%c' to digit".formatted(ch));
+            default ->
+                    throw new IllegalStateException(
+                            "Can't convert SINGLE character '%c' to digit".formatted(ch));
         };
     }
 
@@ -160,8 +162,9 @@ public class IntegerToEnglishWords {
                 case "17" -> "Seventeen";
                 case "18" -> "Eighteen";
                 case "19" -> "Nineteen";
-                default -> throw new IllegalStateException(
-                        "Can't convert 2 DIGITS string: %s".formatted(sub));
+                default ->
+                        throw new IllegalStateException(
+                                "Can't convert 2 DIGITS string: %s".formatted(sub));
             };
         } else {
             // 20, 30, ...., 90
@@ -175,8 +178,9 @@ public class IntegerToEnglishWords {
                         case 7 -> "Seventy";
                         case 8 -> "Eighty";
                         case 9 -> "Ninety";
-                        default -> throw new IllegalStateException(
-                                "Can't convert 3 DIGITS string: %s");
+                        default ->
+                                throw new IllegalStateException(
+                                        "Can't convert 3 DIGITS string: %s");
                     };
 
             return (firstPart + " " + convert1Digit(numStr.charAt(to)).trim()).trim();
